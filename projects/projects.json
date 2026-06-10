@@ -1,7 +1,7 @@
 [
   {
     "name": "Bug Tracking",
-    "desc": "Developed a full-stack Bug Tracking System and secure CRUD operations, issue tracking, status management, and responsive UI for efficient bug lifecycle management.",
+    "desc": "Full-stack Bug Tracking System with secure CRUD operations, issue tracking, status management, and responsive UI.",
     "image": "bug_tracker",
     "category": "fullstack",
     "links": {
@@ -11,7 +11,7 @@
   },
   {
     "name": "Course Selling Website",
-    "desc": "A responsive course-selling platform built with Next.js featuring user authentication, session management, contact form integration, and a modern user interface.",
+    "desc": "Responsive course-selling platform built with Next.js featuring authentication, session management, and contact form integration.",
     "image": "course_selling",
     "category": "fullstack",
     "links": {
@@ -26,7 +26,7 @@
     "category": "frontend",
     "links": {
       "view": "https://aman-kumar991.netlify.app/",
-      "code": "https://aman-kumar991.netlify.app/"
+      "code": "https://github.com/aman01991/My-Portfolio"
     }
   },
   {
@@ -57,6 +57,76 @@
     "links": {
       "view": "https://github.com/aman01991/Bottom-Navigation-bar-using-react-native",
       "code": "https://github.com/aman01991/Bottom-Navigation-bar-using-react-native"
+    }
+  },
+  {
+    "name": "Personal Portfolio",
+    "desc": "A responsive portfolio website built with HTML, CSS, and JavaScript to showcase skills, projects, and achievements.",
+    "image": "portfolio1",
+    "category": "frontend",
+    "links": {
+      "view": "https://github.com/aman01991/AmanKumar-Portfolio",
+      "code": "https://github.com/aman01991/AmanKumar-Portfolio"
+    }
+  },
+  {
+    "name": "3D Cube Animation",
+    "desc": "A 3D rotational animation cube built with HTML and CSS, showcasing CSS3 transforms, animations, and responsive design.",
+    "image": "3d",
+    "category": "frontend",
+    "links": {
+      "view": "https://github.com/aman01991/3D-Rotatinal-Animation-Cube",
+      "code": "https://github.com/aman01991/3D-Rotatinal-Animation-Cube"
+    }
+  },
+  {
+    "name": "Stopwatch Web Application",
+    "desc": "A responsive Stopwatch web application built with HTML, CSS, and JavaScript featuring start, stop, reset, and lap functionalities.",
+    "image": "stopwatch",
+    "category": "frontend",
+    "links": {
+      "view": "https://github.com/aman01991/StopWatch",
+      "code": "https://github.com/aman01991/StopWatch"
+    }
+  },
+  {
+    "name": "JS Analog Clock",
+    "desc": "A responsive Analog Clock web application built with HTML, CSS, and JavaScript featuring real-time updates and smooth animations.",
+    "image": "clock",
+    "category": "frontend",
+    "links": {
+      "view": "https://github.com/aman01991/Analog_Clock",
+      "code": "https://github.com/aman01991/Analog_Clock"
+    }
+  },
+  {
+    "name": "Smart Calculator",
+    "desc": "A responsive calculator web application built with HTML, CSS, and JavaScript for performing basic arithmetic operations.",
+    "image": "calc",
+    "category": "frontend",
+    "links": {
+      "view": "https://github.com/aman01991/Simple-Calculator",
+      "code": "https://github.com/aman01991/Simple-Calculator"
+    }
+  },
+  {
+    "name": "Modern Login UI",
+    "desc": "Developed a responsive and visually appealing login page using HTML5 and CSS3, featuring a modern layout and user-friendly design.",
+    "image": "legend",
+    "category": "frontend",
+    "links": {
+      "view": "https://github.com/aman01991/Legend-Login-Page",
+      "code": "https://github.com/aman01991/Legend-Login-Page"
+    }
+  },
+  {
+    "name": "DSA-in-Java",
+    "desc": "This repository contains implementations of various Data Structures and Algorithms problems using Java, covering fundamental concepts and problem-solving techniques.",
+    "image": "java_dsc",
+    "category": "java",
+    "links": {
+      "view": "https://github.com/aman01991/Legend-Login-Page",
+      "code": "https://github.com/aman01991/Legend-Login-Page"
     }
   }
 ]
