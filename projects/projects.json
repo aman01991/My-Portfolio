@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Bug Tracking",
+    "desc": "Developed a full-stack Bug Tracking System and secure CRUD operations, issue tracking, status management, and responsive UI for efficient bug lifecycle management.",
+    "image": "bug_tracker",
+    "category": "fullstack",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Course Selling Website",
+    "desc": "A responsive course-selling platform built with Next.js featuring user authentication, session management, contact form integration, and a modern user interface.",
+    "image": "course_selling",
+    "category": "fullstack",
+    "links": {
+      "view": "https://skills-owl.netlify.app/",
+      "code": "https://github.com/aman01991/course-selling-site"
+    }
+  },
+  {
+    "name": "Portfolio Website",
+    "desc": "A responsive portfolio website built to showcase about, technical skills, projects, and certifications featuring contact form integration and optimized performance.",
+    "image": "portfolio",
+    "category": "frontend",
+    "links": {
+      "view": "https://aman-kumar991.netlify.app/",
+      "code": "https://aman-kumar991.netlify.app/"
+    }
+  },
+  {
+    "name": "JSP Calculator",
+    "desc": "Web-based calculator developed using Java JSP and Servlets for performing basic arithmetic and percentage calculations.",
+    "image": "jsp_calculator",
+    "category": "java",
+    "links": {
+      "view": "https://github.com/aman01991/JAVA-JSP-Calculator",
+      "code": "https://github.com/aman01991/JAVA-JSP-Calculator"
+    }
+  },
+  {
+    "name": "Balloon Burst",
+    "desc": "An interactive balloon popping game built with HTML, CSS, and JavaScript featuring dynamic gameplay, score tracking, and responsive design.",
+    "image": "balloongame",
+    "category": "frontend",
+    "links": {
+      "view": "https://www.tcs.com",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Bottom Navigation Bar",
+    "desc": "Developed a customizable bottom navigation bar using React Native, featuring responsive design, smooth navigation, and reusable components to enhance mobile application usability and user experience.",
+    "image": "bottomnav",
+    "category": "mobile",
+    "links": {
+      "view": "https://github.com/aman01991/Bottom-Navigation-bar-using-react-native",
+      "code": "https://github.com/aman01991/Bottom-Navigation-bar-using-react-native"
+    }
+  }
+]
